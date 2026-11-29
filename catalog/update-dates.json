@@ -317,6 +317,12 @@
     "source": "https://github.com/hermeslohin/cx16officesuite/releases/tag/v2026.11.21.1",
     "kind": "author"
   },
+  "x16perfect": {
+    "version": "0.1.0",
+    "date": "2026-11-29",
+    "source": "https://github.com/oodler577/X16Perfect/releases/tag/v0.1.0",
+    "kind": "author"
+  },
   "x16pngconverter": {
     "version": "v1.3.0",
     "date": "2025-07-05",

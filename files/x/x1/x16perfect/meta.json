@@ -1,0 +1,20 @@
+{
+  "appid": "x16perfect",
+  "author": {
+    "name": "Brett Estrade"
+  },
+  "category": "Editors",
+  "description": "Native Commander X16 document editor with WordPerfect 5.1-style commands and support for a subset of WordPerfect 5.x documents. Includes inline Reveal Codes, an in-editor guide, and two demos. The tested launcher profile is 65C02 at 8 MHz with 512 KiB banked RAM.",
+  "name": "X16Perfect",
+  "urls": {
+    "download": "https://github.com/oodler577/X16Perfect/releases/download/v0.1.0/X16Perfect-Windows.zip",
+    "source": "https://github.com/oodler577/X16Perfect",
+    "website": "https://github.com/oodler577/X16Perfect/wiki"
+  },
+  "version": "0.1.0",
+  "launcher_page_url": "https://github.com/oodler577/X16Perfect/wiki",
+  "launcher_package": {
+    "format": "zip",
+    "prg": "X16PERF.PRG"
+  }
+}
