@@ -7,6 +7,8 @@ Help needed - it's very easy.
 
 #How To Contribute
 
+Use the full name **X16 For All Time** when referring to the launcher in X16 Files listings, documentation, and announcements.
+
 Minimal JSON entry for a PR,
 
 0. fork our repo
