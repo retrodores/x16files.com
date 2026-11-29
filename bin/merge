@@ -111,11 +111,15 @@ sub process {
 
   if ($path[-1] eq 'meta.json') {
     my $package = delete $info->{launcher_package};
+    my $page_url = delete $info->{launcher_page_url};
     my $appid = $info->{appid};
     die "Missing appid in $file\n" unless defined $appid && length $appid;
     die "Duplicate appid $appid in $file\n" if exists $launcher_programs{$appid};
 
     my $program = { appid => $appid };
+    if (defined $page_url && !ref $page_url && $page_url =~ m{\Ahttps?://[^/\s?#@\\]+(?:[/?#][^\s\\]*)?\z}i) {
+      $program->{page_url} = $page_url;
+    }
     for my $field (qw/name category version description/) {
       $program->{$field} = $info->{$field} if defined $info->{$field};
     }
@@ -181,7 +185,7 @@ close $fh;
 my @programs = map { $launcher_programs{$_} } sort keys %launcher_programs;
 foreach my $program (@programs) {
   my $category_page = $cats->{lc $program->{category}}->{slug};
-  $program->{page_url} = "https://x16files.com/directory/$category_page.html#app-$program->{appid}";
+  $program->{page_url} //= "https://x16files.com/directory/$category_page.html#app-$program->{appid}";
 }
 
 my $launcher_path = "$Bin/../data/launcher.json";

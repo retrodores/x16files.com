@@ -29,7 +29,8 @@ catalog listing. The feed copies `name`, `category`, `author.name`,
 When `urls.source` supplies an HTTP(S) code repository, the feed includes
 it as the optional `source_url` field. The project page also shows a
 **Source code** link, accessible from the launcher's **Open project page**
-button.
+button. Set `launcher_page_url` in a metadata record to point that
+button to a specific HTTP(S) project page.
 
 Every program can be browsed. A single verified download appears as
 `package`. Several verified downloads appear as `packages`. Each package

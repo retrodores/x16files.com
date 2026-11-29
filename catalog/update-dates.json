@@ -180,9 +180,9 @@
     "kind": "author"
   },
   "railgunner": {
-    "version": "1.0",
-    "date": "2026-11-27",
-    "source": "https://github.com/p8ug/rail-gunner/releases/tag/v1.0.0",
+    "version": "1.1.0",
+    "date": "2026-11-28",
+    "source": "https://github.com/p8ug/rail-gunner/releases/tag/v1.1.0",
     "kind": "author"
   },
   "sodokusolver": {
@@ -276,9 +276,9 @@
     "kind": "author"
   },
   "x16emuserialnetwork": {
-    "version": "v0.2.0",
-    "date": "2026-11-16",
-    "source": "https://github.com/oodler577/x16-emulator/releases/tag/serial-network-v0.2.0",
+    "version": "v0.2.1",
+    "date": "2026-11-29",
+    "source": "https://github.com/oodler577/x16-emulator/releases/tag/serial-network-v0.2.1",
     "kind": "author"
   },
   "x16fishtank": {

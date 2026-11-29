@@ -4,16 +4,17 @@
     "name": "Brett Estrade"
   },
   "category": "Games",
-  "description": "An arcade grid shooter for the Commander X16. Dodge rail guns and take on Classic formations or enemies that grow according to Conway Life, HighLife, Rule 30, or Rule 110. Supports keyboard and SNES controls. Targets a 65C02 at 8 MHz with 512 KB.",
+  "description": "Arcade grid shooter for the Commander X16. Conway Life and HighLife now evolve directly on the playfield with blinkers, gliders, and a HighLife replicator on later waves. Your shots change the next generation. Also includes Classic, Rule 30, and Rule 110. Supports keyboard and SNES controls.",
   "name": "Rail Gunner",
   "urls": {
-    "download": "https://github.com/p8ug/rail-gunner/releases/download/v1.0.0/RAILGUN.PRG",
+    "download": "https://github.com/p8ug/rail-gunner/releases/download/v1.1.0/RAILGUN.PRG",
     "source": "https://github.com/p8ug/rail-gunner",
     "website": "https://github.com/p8ug/rail-gunner/wiki/Player-Guide",
     "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9255"
   },
-  "version": "1.0",
+  "version": "1.1.0",
   "launcher_package": {
     "format": "prg"
-  }
+  },
+  "launcher_page_url": "https://cx16forum.com/forum/viewtopic.php?t=9255"
 }
