@@ -173,6 +173,12 @@
     "source": "https://github.com/voidstar78/METDEFX16/releases/tag/v1.0.0",
     "kind": "author"
   },
+  "packet16": {
+    "version": "",
+    "date": "2026-09-13",
+    "source": "https://cx16forum.com/forum/viewtopic.php?t=9212#p38721",
+    "kind": "forum"
+  },
   "prog8compiler": {
     "version": "v12.3.5",
     "date": "2026-10-29",

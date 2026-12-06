@@ -1,0 +1,14 @@
+{
+  "appid": "packet16",
+  "author": {
+    "name": "sandlbn"
+  },
+  "category": "Internet",
+  "description": "A two-pane FTP client for the Commander X16 with mouse controls, saved servers, and batch transfers. Requires a TexElec Serial & ESP32 Network Card running Zimodem with Wi-Fi already configured. Supports passive FTP.",
+  "name": "Packet16",
+  "urls": {
+    "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9212",
+    "download": "https://cx16forum.com/forum/download/file.php?id=5100"
+  },
+  "version": ""
+}
