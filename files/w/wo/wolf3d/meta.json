@@ -1,0 +1,15 @@
+{
+  "appid": "wolf3d",
+  "author": {
+    "name": "sandlbn"
+  },
+  "category": "Games",
+  "description": "Commander X16 port of the Wolfenstein 3D shareware episode, built from Wolf4SDL. Includes all 10 shareware levels and supports keyboard and joypad controls. Requires 2 MB of banked RAM.",
+  "name": "Wolfenstein 3D - Shareware",
+  "urls": {
+    "download": "https://cx16forum.com/forum/download/file.php?id=5096",
+    "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9207"
+  },
+  "version": "",
+  "launcher_page_url": "https://cx16forum.com/forum/viewtopic.php?t=9207"
+}

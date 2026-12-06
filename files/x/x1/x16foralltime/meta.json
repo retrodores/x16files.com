@@ -4,13 +4,13 @@
     "name": "Brett Estrade"
   },
   "category": "Tools",
-  "description": "Windows launcher for Commander X16 programs. Browse X16 Files and the SD Card Kit offline after the first successful refresh, cancel downloads, and replay launches from History. Remove Favorites without deleting their files and undo the last removal during the current session. Version 1.0.7 adds automatic installation of the official X16Emu R49 Win64 Serial/Network overlay 0.2.1. Requires Windows 10 or later and .NET Framework 4.8 or later.",
+  "description": "Windows launcher for Commander X16 programs with Favorites, launch History, and offline browsing of X16 Files and the SD Card Kit after the initial refresh. Version 1.0.11 adds three builds of the shared x16net Gopher browser for native TexElec, native Calypso, and portable sockets. The Servers tab can compare cards against one local fixture and export diagnostic kits to SD. Requires Windows 10 or later and .NET Framework 4.8 or later.",
   "name": "X16 For All Time",
   "urls": {
-    "download": "https://github.com/retrodores/x16-for-all-time/releases/download/v1.0.7/X16ForAllTime-1.0.7-Setup.exe",
+    "download": "https://github.com/retrodores/x16-for-all-time/releases/download/v1.0.11/X16ForAllTime-1.0.11-Setup.exe",
     "source": "https://github.com/retrodores/x16-for-all-time",
     "website": "https://github.com/retrodores/x16-for-all-time/wiki",
     "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9253"
   },
-  "version": "v1.0.7"
+  "version": "v1.0.11"
 }
