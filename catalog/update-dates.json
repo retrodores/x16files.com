@@ -300,9 +300,9 @@
     "kind": "author"
   },
   "x16gopher": {
-    "version": "v0.1.3 (80x60 preview, 2026-11-16)",
-    "date": "2026-11-26",
-    "source": "https://api.github.com/repos/retrodores/x16net/releases/assets/794415051",
+    "version": "v0.2.1",
+    "date": "2026-12-06",
+    "source": "https://github.com/retrodores/x16net/releases/tag/v0.2.1",
     "kind": "author"
   },
   "x16moviemaker": {
