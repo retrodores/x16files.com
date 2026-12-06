@@ -1,0 +1,16 @@
+{
+  "appid": "xsled",
+  "author": {
+    "name": "Xiphod"
+  },
+  "category": "Games",
+  "description": "A winter sledding game for the Commander X16. Steer left and right to maintain speed, stay on the course, and watch out for hazards and the PETSCII robot.",
+  "name": "XSLED",
+  "urls": {
+    "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9260",
+    "source": "https://cx16forum.com/forum/download/file.php?id=5278",
+    "download": "https://cx16forum.com/forum/download/file.php?id=5277",
+    "webemu": "https://cx16forum.com/webemu/x16emu.html?manifest=/forum/download/file.php?id=5277"
+  },
+  "version": ""
+}
