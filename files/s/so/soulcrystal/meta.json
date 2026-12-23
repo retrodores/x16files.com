@@ -1,0 +1,13 @@
+{
+  "appid": "soulcrystal",
+  "author": {
+    "name": "desertfish"
+  },
+  "category": "Games",
+  "description": "Text-and-graphics adventure ported to the Commander X16. Originally German, translated into English, with both language versions available. Play as Dave in the village of Eaglestone and uncover an ancient evil. Features big colorful bitmap art scenes converted from the HD fan remake of the game, typed or clickable commands, and a savegame system.",
+  "name": "Soul Crystal",
+  "urls": {
+    "x16forum": "https://cx16forum.com/forum/viewtopic.php?t=9264"
+  },
+  "version": ""
+}
